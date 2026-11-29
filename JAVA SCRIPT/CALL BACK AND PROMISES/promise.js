@@ -1,0 +1,46 @@
+console.log('this is promises');
+
+let prom1 = new Promise( (resolve , reject)=>{
+    let a = Math.random()
+
+    if(a<5){
+        reject("No random number are not supporting you")  //reject means show your error type
+    }else{
+        setTimeout(() => {
+            console.log("Yes im done")
+            resolve("harry")
+        }, 3000);
+    }
+
+   
+})
+
+// prom1.then((a)=>{
+//     console.log(a)
+// }).catch((err)=>{
+//     console.log(err);
+    
+// })
+
+let prom2 = new Promise( (resolve , reject)=>{
+    let a = Math.random()
+
+    if(a<5){
+        reject("No random number are not supporting you2")  //reject means show your error type
+    }else{
+        setTimeout(() => {
+            console.log("Yes im done2")
+            resolve("harry2")
+        }, 1000);
+    }
+})
+
+let p3 =Promise.all([prom1, prom2])
+
+p3.then( (a)=>{
+    console.log(a);
+    
+}).catch( (err)=>{
+    console.log(err);
+    
+})

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <H1>I am body</H1>
+    <style>
+        body{
+            background-color: blue;
+        }
+        .boxes{
+            display: flex;
+        }
+        .box{
+            height: 400px;
+            width: 350px;
+            background-color: chartreuse;
+            border: 2px solid black;
+            
+        }
+         @media only screen and (orientation: landscape) {
+         body{
+           border: 2px solid rgb(0, 0, 0);
+           
+         }
+       }
+
+       @media only screen and (max-width:500px){
+        body{
+            background-color: red;
+        }
+        .boxes{
+            flex-direction: column;
+        }
+
+       }
+      
+    </style>
+    <div class="boxes">
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    </div>
+    
+    
+</body>
+</html>

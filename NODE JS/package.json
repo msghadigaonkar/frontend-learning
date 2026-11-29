@@ -1,0 +1,17 @@
+{
+  "name": "spotify.js",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "sarvesh ghadi",
+  "license": "ISC",
+  "description": "this is the my app",
+  "dependencies": {
+    "express": "^5.1.0",
+    "slugify": "^1.6.6"
+  }
+}

@@ -1,0 +1,26 @@
+body{
+    background-color: aqua;
+}
+.Cards{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+}
+.card{
+    height: 120px;
+    width: 200px;
+    background-color: rgb(199, 106, 142);
+    padding: 23px;
+    margin-bottom: 13px;
+}
+
+@media only screen and (max-width:992px) {
+   .Cards{
+      grid-template-columns: 1fr;  /*2 card per row tablet view*/
+   }
+}
+@media only screen and (max-width:992px) {
+   .Cards{
+      grid-template-columns: repeat(2,1fr);  /*1 card per row mobile view*/
+   }
+}

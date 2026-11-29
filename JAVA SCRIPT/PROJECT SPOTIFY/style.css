@@ -1,0 +1,166 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.left {
+    width: 25vw;
+    padding: 12px;
+}
+
+.right {
+    width: 75vw;
+}
+
+.home {
+    padding: 12px;
+}
+
+.home ul li {
+    display: flex;
+    gap: 12px;
+    width: 18px;
+    list-style-type: none;
+    padding-top: 14px;
+}
+
+.lihead {
+    display: flex;
+    gap: 12px;
+    width: 18px;
+    padding-top: 14px;
+    align-items: center;
+    font-size: 14px;
+}
+
+.librery {
+    min-height: 80vh;
+    position: relative;
+}
+
+/* jaha par hum posion bottom ya fir or koi position dena chahte ho tab uske parent ko relative karo
+                          jaise ki maine footer absolute ko botton 0Px diya aur uska parent librery ko relative */
+.footer {
+    display: flex;
+    gap: 12px;
+    position: absolute;
+    bottom: 0px;
+    font-size: 13px;
+    padding: 10px 0;
+
+}
+
+
+.footer a {
+    color: gray;
+    text-decoration: none;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(54, 53, 53);
+    height: 110px;
+}
+
+.header>* {
+    padding: 25px;
+}
+
+.right {
+    margin: 19px 0;
+    position: relative;
+}
+
+.SpotifyPlaylist {
+    padding: 16px;
+}
+
+.CardContainer {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+    margin: 18px;
+    max-height: 70vh;
+    overflow: scroll;
+}
+
+.cards>* {
+    padding-top: 10px;
+}
+
+.cards {
+    width: 150px;
+    padding: 15px;
+    background-color: #252525;
+    border-radius: 7px;
+    margin-top: 15px;
+    position: relative;
+}
+
+.cards img {
+    width: 100%;
+    object-fit: contain;
+}
+.buttons >*{
+     margin: 12px;
+}
+
+
+.play {
+    position: absolute;
+    top: 168px;
+    right: 26px;
+    opacity: 0;
+}
+/* .play:hover{
+    opacity: 1;
+    transition: all 1s ease-out;
+    position: absolute;
+    top: 110px;
+} */
+.signupbtn{
+    background-color:  rgb(54, 53, 53);
+    border: none;
+    outline: none;
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(162, 157, 157);
+    cursor: pointer;
+}
+.signupbtn:hover{
+    font-size: 16px;
+    color: white;
+}
+.loginbtn{
+    background-color: white;
+    color: black;
+    border-radius: 70px;
+    width: 82px;
+    padding: 8px;
+    font-weight: 500;
+    font-size: 15px;
+}
+.loginbtn:hover{
+    font-weight: bold;
+    font-size: 18px;
+}
+.Play-bar{
+    background-color: rgb(108, 172, 108);
+    width: 100%;
+    position: absolute;
+    bottom: 0px;
+    padding:12px;
+    outline: none;
+}
+.Song-Buttons{
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+}

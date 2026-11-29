@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow-: auto;
+    background-color: rgb(194, 203, 203);
+}
+
+.nav {
+    height: 10vh;
+    width: 100vw;
+    background-color: #8abe86;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.nav-logo {
+    height: 10vh;
+    width: 15vw;
+
+}
+
+.logo {
+    background-image: url("lopo.jpg");
+    background-size: cover;
+    height: 10vh;
+    width: 15vw;
+    background-repeat: no-repeat;
+    background-position: 0px -92px;
+
+}
+
+.bar ul {
+    display: flex;
+    gap: 140px;
+    margin-left: 0.5px;
+
+}
+
+.bar ul li {
+    list-style-type: none;
+    display: inline;
+    font-size: 60px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+section {
+    display: flex;
+}
+
+.sec-1 {
+    height: 35vh;
+    width: 95vw;
+    background-color: rgb(100, 150, 19);
+    margin: 40px;
+    border-radius: 25px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.sec-1 p {
+    color: white;
+    font-size: 100px;
+    font-weight: 800;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: underline;
+}
+
+.photo-sec {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slider {
+    height: 75vh;
+    width: 58vw;
+    margin: 55px;
+    border-radius: 50px;
+    border: solid black 2px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.images {
+    display: flex;
+    animation: scroll 6s 1 infinite;
+
+
+}
+
+.slider img {
+    width: 100em;
+    height: 100em;
+    flex-shrink: 0;
+
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    33.33% {
+        transform: translateX(-300px);
+    }
+
+    66.66% {
+        transform: translateX(-600px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
